@@ -204,7 +204,7 @@ export interface EquipoContent {
 
 export const equipoContent: EquipoContent = {
   badge: "Seniority",
-  headline: "Fundada por tres ingenieros de software senior",
+  headline: "Fundada por dos ingenieros de software senior",
   body: "Sin juniors, sin intermediarios. Cada decisión técnica la toma alguien con más de ocho años construyendo software de producción.",
   members: [
     {
@@ -222,14 +222,6 @@ export const equipoContent: EquipoContent = {
       bio: "Lead Engineer especializado en arquitecturas de microfrontends y librerías core cross-team para banca. Spec-driven development e ingeniería asistida por IA: validación automatizada, CI/CD y workflows agénticos integrados al ciclo de desarrollo.",
       photo: "/team/team-joel.jpeg",
       linkedin: "https://www.linkedin.com/in/joel-sulca-cordova",
-    },
-    {
-      name: "Leonardo Aquino",
-      specialty: "Liderazgo Técnico",
-      exp: "+10 años",
-      bio: "Technical Leader con +10 años entregando software para sector público y privado. Lidera equipos frontend y alinea cada decisión técnica con producto y negocio. Gestiona roadmaps técnicos y coordina con stakeholders en proyectos de alto impacto.",
-      photo: "/team/team-leonardo.jpeg",
-      linkedin: "https://www.linkedin.com/in/leonardo-jose-aquino-carhuatocto-2a46a040",
     },
   ],
 };
@@ -327,7 +319,7 @@ export const heroContent: HeroContent = {
   },
   stats: [
     { value: "+8", label: ["Años de experiencia", "por ingeniero"] },
-    { value: "3", label: ["Ingenieros senior", "fundadores"] },
+    { value: "2", label: ["Ingenieros senior", "fundadores"] },
     { value: "0", label: ["Deuda técnica", "de origen"], gradient: true },
   ],
 };
